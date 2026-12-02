@@ -1,0 +1,46 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+.venv/
+venv/
+
+# Strictly exclude clinical data, model weights, and empirical output tables
+*.parquet
+*.feather
+*.orc
+*.h5
+*.hdf5
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+*.joblib
+*.xlsx
+*.xls
+*.tif
+*.tiff
+private/
+local/
+sealed_test_pack/
+train_pack/
+outputs/
+results/
+figure_data/
+s3_run/
+s5_run/
+s5_backup/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

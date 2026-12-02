@@ -1,0 +1,11 @@
+{
+  "schema": "v025_external_main_probe_v1",
+  "architecture": "large",
+  "endpoint": "GDM",
+  "landmark": 14,
+  "arm": "A3",
+  "seed": 1101,
+  "standardization": {"file": "standardization.json", "sha256": "REPLACE_WITH_AUTHORIZED_SHA256"},
+  "checkpoint": {"file": "checkpoint.pt", "sha256": "REPLACE_WITH_AUTHORIZED_SHA256"},
+  "probe_panel": {"file": "probes.npz", "sha256": "REPLACE_WITH_AUTHORIZED_SHA256"}
+}
